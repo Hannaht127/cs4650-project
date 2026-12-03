@@ -1,0 +1,25 @@
+# Secrets
+.env
+
+# Raw data and model weights (never commit)
+data/raw/*
+!data/raw/.gitkeep
+outputs/adapters/*
+!outputs/adapters/.gitkeep
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+
+# NOTE: outputs/predictions/ and outputs/results/ are deliberately NOT ignored,
+# because Person 2 must commit prediction and result files (see task breakdown).
+
+# Python / tooling
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
