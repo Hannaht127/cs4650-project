@@ -1,0 +1,16 @@
+# Python 3.11
+torch>=2.3
+transformers>=4.51        # Qwen3 support
+peft>=0.11
+accelerate>=0.30
+bert-score>=0.3.13
+sacrebleu>=2.4
+openai>=1.40
+pandas>=2.0
+numpy>=1.26
+openpyxl>=3.1
+scipy>=1.11
+matplotlib>=3.8
+pyyaml>=6.0
+kaggle>=1.6               # only needed to download the raw dataset
+pytest>=8.0
