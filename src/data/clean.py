@@ -63,6 +63,13 @@ def _is_type_column(series: pd.Series) -> bool:
     return bool(vals) and sum(v in TYPE_MAP for v in vals) / len(vals) >= 0.8
 
 
+def _is_numeric_like(series: pd.Series) -> bool:
+    """True for ID/number columns (even when read as text)."""
+    vals = [normalize_text(v) for v in series.dropna()]
+    vals = [v for v in vals if v]
+    return bool(vals) and all(v.replace(".", "", 1).isdigit() for v in vals)
+
+
 def _mean_len(series: pd.Series) -> float:
     vals = [normalize_text(v) for v in series.dropna()]
     return sum(len(v) for v in vals) / max(len(vals), 1)
@@ -85,7 +92,8 @@ def detect_columns(df: pd.DataFrame, overrides=None) -> dict:
 
     def free():
         used = set(cols.values())
-        return [c for c in df.columns if c not in used and not pd.api.types.is_numeric_dtype(df[c])]
+        return [c for c in df.columns if c not in used and not pd.api.types.is_numeric_dtype(df[c])
+                and not _is_numeric_like(df[c])]
 
     if "type" not in cols:
         for c in free():

@@ -59,3 +59,9 @@ def test_clean_frame():
     assert stats["duplicates_removed"] == 1
     assert stats["empty_dropped"] == 1
     assert stats["unknown_type_dropped"] == 1
+
+
+def test_id_column_is_never_the_phrase():
+    df = pd.DataFrame({"soz_id": ["1", "2"], "sozum": ["a'dan z'ye", "aba gibi"],
+                       "anlami": ["baştan aşağı, tamamen", "kaba ve kalın kumaş"], "turu2": ["Deyim", "Deyim"]})
+    assert detect_columns(df) == {"type": "turu2", "meaning": "anlami", "phrase": "sozum"}
