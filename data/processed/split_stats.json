@@ -1,0 +1,20 @@
+{
+  "seed": 42,
+  "train": {
+    "total": 1100,
+    "idiom": 902,
+    "proverb": 198
+  },
+  "val": {
+    "total": 200,
+    "idiom": 164,
+    "proverb": 36
+  },
+  "test": {
+    "total": 200,
+    "idiom": 164,
+    "proverb": 36
+  },
+  "leakage_dropped_from_train": 0,
+  "spotcheck_ids": 100
+}
