@@ -1,0 +1,20 @@
+# Sweep: rank 32, lr 2e-4 (alpha = 2 x rank, as in the default).
+# Effective batch size = batch_size; micro_batch_size is what fits on the GPU
+# (gradient accumulation makes up the difference).
+lora:
+  r: 32
+  alpha: 64
+  dropout: 0.05
+  target_modules: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]
+training:
+  learning_rate: 2.0e-4
+  lr_scheduler_type: cosine
+  warmup_ratio: 0.03
+  num_train_epochs: 3
+  batch_size: 16
+  micro_batch_size: 16
+  eval_batch_size: 16
+  max_length: 256
+  weight_decay: 0.0
+  logging_steps: 5
+  gradient_checkpointing: false
