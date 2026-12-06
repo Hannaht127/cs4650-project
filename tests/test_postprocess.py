@@ -35,6 +35,27 @@ def test_postprocess_drops_explanation_lines():
     assert postprocess(raw) == "Every cloud has a silver lining."
 
 
+def test_prompt_echo_then_marked_answer():
+    # Real baseline output (tr-00071, pilot run)
+    raw = ("If an English idiom or proverb with the same meaning exists, use it; otherwise, "
+           "give a fluent, non-literal translation that preserves the meaning.\n\n"
+           "English: A good horse does not run in a bad race.")
+    assert postprocess(raw) == "A good horse does not run in a bad race."
+
+
+def test_prompt_echo_then_unmarked_answer():
+    raw = "Reply with the English translation only.\nBirds of a feather flock together."
+    assert postprocess(raw) == "Birds of a feather flock together."
+
+
+def test_marked_line_wins_over_earlier_line():
+    assert postprocess("Here you go.\nTranslation: Speak of the devil") == "Speak of the devil"
+
+
+def test_only_prompt_echo_gives_empty():
+    assert postprocess("Translate the following Turkish idiom into natural English.") == ""
+
+
 # Rule 3: prefixes
 def test_strip_prefixes():
     assert strip_prefix("Translation: Hello") == "Hello"
