@@ -350,6 +350,9 @@ def train(cfg: dict, run_name: str, train_file, val_file, train_fraction: float 
     t0 = time.time()
     trainer.train()
     runtime = time.time() - t0
+    # Copy the history first: evaluate() appends an extra eval entry for the reloaded
+    # best model, which would show up as a duplicate final epoch in the loss curves.
+    log_history = copy.deepcopy(trainer.state.log_history)
     final_eval = trainer.evaluate()  # the best model (load_best_model_at_end)
 
     # Save adapter + tokenizer + config + summary
@@ -361,7 +364,6 @@ def train(cfg: dict, run_name: str, train_file, val_file, train_fraction: float 
     with open(out_dir / "config.yaml", "w", encoding="utf-8") as f:
         yaml.safe_dump(saved_cfg, f, sort_keys=False, allow_unicode=True)
 
-    log_history = trainer.state.log_history
     TRAIN_LOGS_DIR.mkdir(parents=True, exist_ok=True)
     log_path = TRAIN_LOGS_DIR / f"{run_name}.json"
     log_path.write_text(json.dumps(log_history, indent=2), encoding="utf-8")
