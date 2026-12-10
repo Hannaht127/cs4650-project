@@ -1,0 +1,33 @@
+{
+  "system": "lora_r32",
+  "split": "val",
+  "n": 200,
+  "n_empty": 0,
+  "overall": {
+    "n": 200,
+    "bertscore_p": 0.4671147535275668,
+    "bertscore_r": 0.46525623549357986,
+    "bertscore_f1": 0.4663608934218064,
+    "chrf": 31.541875124593865
+  },
+  "by_type": {
+    "idiom": {
+      "n": 164,
+      "bertscore_p": 0.47132096265828827,
+      "bertscore_r": 0.4610946764104727,
+      "bertscore_f1": 0.46635012495013456,
+      "chrf": 31.307918415309675
+    },
+    "proverb": {
+      "n": 36,
+      "bertscore_p": 0.44795313415428,
+      "bertscore_r": 0.4842144490944015,
+      "bertscore_f1": 0.46640994979275596,
+      "chrf": 32.60767791133295
+    }
+  },
+  "chrf_corpus": 31.97048025123855,
+  "bertscore_hash": "roberta-large_L17_no-idf_version=0.3.12(hug_trans=5.24.1)-rescaled",
+  "predictions_file": "/content/drive/MyDrive/cs4650-project/outputs/predictions/lora_r32_val.jsonl",
+  "references_file": "/content/drive/MyDrive/cs4650-project/data/processed/val.jsonl"
+}
