@@ -1,0 +1,62 @@
+{
+  "test": {
+    "total": 200,
+    "accept": 200,
+    "edit": 0,
+    "reject": 0,
+    "by_type": {
+      "idiom": {
+        "accept": 164,
+        "edit": 0,
+        "reject": 0
+      },
+      "proverb": {
+        "accept": 36,
+        "edit": 0,
+        "reject": 0
+      }
+    },
+    "draft_accept_rate": 1.0,
+    "written": 200
+  },
+  "spotcheck": {
+    "total": 100,
+    "accept": 100,
+    "edit": 0,
+    "reject": 0,
+    "by_type": {
+      "idiom": {
+        "accept": 79,
+        "edit": 0,
+        "reject": 0
+      },
+      "proverb": {
+        "accept": 21,
+        "edit": 0,
+        "reject": 0
+      }
+    },
+    "draft_accept_rate": 1.0,
+    "train_before": 13173,
+    "train_after": 13173
+  },
+  "overall": {
+    "total": 300,
+    "accept": 300,
+    "edit": 0,
+    "reject": 0,
+    "by_type": {
+      "idiom": {
+        "accept": 243,
+        "edit": 0,
+        "reject": 0
+      },
+      "proverb": {
+        "accept": 57,
+        "edit": 0,
+        "reject": 0
+      }
+    },
+    "draft_accept_rate": 1.0
+  }
+}
