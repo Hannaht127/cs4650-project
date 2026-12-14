@@ -1,0 +1,22 @@
+{
+  "test": {
+    "total": 200,
+    "accept": 200,
+    "edit": 0,
+    "reject": 0,
+    "by_type": {
+      "idiom": {
+        "accept": 164,
+        "edit": 0,
+        "reject": 0
+      },
+      "proverb": {
+        "accept": 36,
+        "edit": 0,
+        "reject": 0
+      }
+    },
+    "draft_accept_rate": 1.0,
+    "written": 200
+  }
+}
