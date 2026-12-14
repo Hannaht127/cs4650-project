@@ -60,4 +60,4 @@ If column auto-detection in `clean.py` picks the wrong columns, it prints the co
 
 Links to the best and ablation adapters (Person 3 adds these):
 
-- _TBD_
+- https://drive.google.com/drive/folders/1hEkiKiNKr6FVROy78pz7dpUexaMZd605?usp=drive_link
