@@ -1,0 +1,289 @@
+{
+  "systems": {
+    "baseline": "baseline",
+    "finetuned": "lora_best"
+  },
+  "difference": "finetuned - baseline",
+  "overall": {
+    "n_items": 200,
+    "ratings": {
+      "baseline": {
+        "adequacy": {
+          "n": 200,
+          "mean": 1.775,
+          "sd": 1.2816348698824063
+        },
+        "fluency": {
+          "n": 200,
+          "mean": 4.18,
+          "sd": 1.045497645446017
+        }
+      },
+      "lora_best": {
+        "adequacy": {
+          "n": 200,
+          "mean": 2.285,
+          "sd": 1.4119999003516128
+        },
+        "fluency": {
+          "n": 200,
+          "mean": 4.655,
+          "sd": 0.7270612700813194
+        }
+      }
+    },
+    "wilcoxon": {
+      "adequacy": {
+        "n": 200,
+        "n_nonzero": 102,
+        "mean_diff": 0.51,
+        "median_diff": 0.0,
+        "statistic": 1122.0,
+        "p_value": 2.8853298415042424e-07
+      },
+      "fluency": {
+        "n": 200,
+        "n_nonzero": 89,
+        "mean_diff": 0.475,
+        "median_diff": 0.0,
+        "statistic": 657.0,
+        "p_value": 1.653160073017223e-08
+      }
+    },
+    "literal": {
+      "rate": {
+        "baseline": 0.16,
+        "lora_best": 0.145
+      },
+      "count": {
+        "baseline": 32,
+        "lora_best": 29
+      },
+      "mcnemar": {
+        "only_baseline": 23,
+        "only_finetuned": 20,
+        "both": 9,
+        "neither": 148,
+        "p_value": 0.7607916425613439
+      }
+    },
+    "preference": {
+      "wins": {
+        "baseline": 32,
+        "lora_best": 118
+      },
+      "ties": 50,
+      "sign_test_p": 8.839070431755038e-13
+    }
+  },
+  "by_type": {
+    "idiom": {
+      "n_items": 164,
+      "ratings": {
+        "baseline": {
+          "adequacy": {
+            "n": 164,
+            "mean": 1.8902439024390243,
+            "sd": 1.3657160423180217
+          },
+          "fluency": {
+            "n": 164,
+            "mean": 4.298780487804878,
+            "sd": 1.0041623683191014
+          }
+        },
+        "lora_best": {
+          "adequacy": {
+            "n": 164,
+            "mean": 2.3292682926829267,
+            "sd": 1.478308418544037
+          },
+          "fluency": {
+            "n": 164,
+            "mean": 4.847560975609756,
+            "sd": 0.5026861855742014
+          }
+        }
+      },
+      "wilcoxon": {
+        "adequacy": {
+          "n": 164,
+          "n_nonzero": 79,
+          "mean_diff": 0.43902439024390244,
+          "median_diff": 0.0,
+          "statistic": 787.0,
+          "p_value": 7.636306392820325e-05
+        },
+        "fluency": {
+          "n": 164,
+          "n_nonzero": 64,
+          "mean_diff": 0.5487804878048781,
+          "median_diff": 0.0,
+          "statistic": 153.0,
+          "p_value": 1.3869291919967898e-09
+        }
+      },
+      "literal": {
+        "rate": {
+          "baseline": 0.15853658536585366,
+          "lora_best": 0.08536585365853659
+        },
+        "count": {
+          "baseline": 26,
+          "lora_best": 14
+        },
+        "mcnemar": {
+          "only_baseline": 20,
+          "only_finetuned": 8,
+          "both": 6,
+          "neither": 130,
+          "p_value": 0.03569813817739487
+        }
+      },
+      "preference": {
+        "wins": {
+          "baseline": 27,
+          "lora_best": 89
+        },
+        "ties": 48,
+        "sign_test_p": 6.438995104259033e-09
+      }
+    },
+    "proverb": {
+      "n_items": 36,
+      "ratings": {
+        "baseline": {
+          "adequacy": {
+            "n": 36,
+            "mean": 1.25,
+            "sd": 0.5542047068934521
+          },
+          "fluency": {
+            "n": 36,
+            "mean": 3.638888888888889,
+            "sd": 1.0731203574563766
+          }
+        },
+        "lora_best": {
+          "adequacy": {
+            "n": 36,
+            "mean": 2.0833333333333335,
+            "sd": 1.0522085616183026
+          },
+          "fluency": {
+            "n": 36,
+            "mean": 3.7777777777777777,
+            "sd": 0.9292427365828928
+          }
+        }
+      },
+      "wilcoxon": {
+        "adequacy": {
+          "n": 36,
+          "n_nonzero": 23,
+          "mean_diff": 0.8333333333333334,
+          "median_diff": 1.0,
+          "statistic": 23.5,
+          "p_value": 0.0003604424458851602
+        },
+        "fluency": {
+          "n": 36,
+          "n_nonzero": 25,
+          "mean_diff": 0.1388888888888889,
+          "median_diff": 0.0,
+          "statistic": 138.5,
+          "p_value": 0.5017914824430891
+        }
+      },
+      "literal": {
+        "rate": {
+          "baseline": 0.16666666666666666,
+          "lora_best": 0.4166666666666667
+        },
+        "count": {
+          "baseline": 6,
+          "lora_best": 15
+        },
+        "mcnemar": {
+          "only_baseline": 3,
+          "only_finetuned": 12,
+          "both": 3,
+          "neither": 18,
+          "p_value": 0.03515625
+        }
+      },
+      "preference": {
+        "wins": {
+          "baseline": 5,
+          "lora_best": 29
+        },
+        "ties": 2,
+        "sign_test_p": 3.8558151572942734e-05
+      }
+    }
+  },
+  "error_types": {
+    "baseline": {
+      "none": 15,
+      "literal": 29,
+      "partial_meaning": 40,
+      "wrong_meaning": 109,
+      "untranslated": 0,
+      "extra_content": 7,
+      "other": 0
+    },
+    "lora_best": {
+      "none": 25,
+      "literal": 25,
+      "partial_meaning": 70,
+      "wrong_meaning": 80,
+      "untranslated": 0,
+      "extra_content": 0,
+      "other": 0
+    }
+  },
+  "consistency": {
+    "n_repeated_items": 20,
+    "adequacy": {
+      "n": 40,
+      "percent_agreement": 1.0,
+      "within_one": 1.0,
+      "quadratic_weighted_kappa": 1.0
+    },
+    "fluency": {
+      "n": 40,
+      "percent_agreement": 1.0,
+      "within_one": 1.0,
+      "quadratic_weighted_kappa": 1.0
+    },
+    "literal": {
+      "n": 40,
+      "percent_agreement": 1.0
+    },
+    "error_type": {
+      "n": 40,
+      "percent_agreement": 1.0
+    },
+    "preference": {
+      "n": 20,
+      "percent_agreement": 0.95
+    }
+  },
+  "bertscore_f1_vs_adequacy_spearman": {
+    "pooled": {
+      "n": 400,
+      "rho": 0.5213801097619554,
+      "p_value": 2.918614466854822e-29
+    },
+    "baseline": {
+      "n": 200,
+      "rho": 0.42138521053864214,
+      "p_value": 5.174552158295587e-10
+    },
+    "lora_best": {
+      "n": 200,
+      "rho": 0.5532872532241334,
+      "p_value": 1.9590682152274962e-17
+    }
+  }
+}
