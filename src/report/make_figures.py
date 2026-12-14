@@ -25,6 +25,7 @@ import warnings
 from pathlib import Path
 
 import matplotlib
+import matplotlib.ticker
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
@@ -197,12 +198,14 @@ def scores_by_type_chart(base, ft, ref, base_name, ft_name) -> None:
     ax.set_xticks(x, types)
     ax.set_ylabel("BERTScore F1")
     ax.set_title("Score by entry type")
-    ax.legend()
+    ax.set_ylim(0, ax.get_ylim()[1] * 1.2)  # headroom so the legend does not cover the bars
+    ax.legend(loc="upper center", ncol=2, frameon=False)
     save_fig(fig, "scores_by_type")
 
 
 def training_loss_chart() -> None:
-    files = sorted((config.RESULTS_DIR / "train_logs").glob("*.json"))
+    # The smoke test (1 epoch on the pilot set) only checks the pipeline; leave it out.
+    files = [p for p in sorted((config.RESULTS_DIR / "train_logs").glob("*.json")) if p.stem != "smoke"]
     if not files:
         warn("no training logs in outputs/results/train_logs/; loss curves skipped")
         return
@@ -217,6 +220,7 @@ def training_loss_chart() -> None:
             ax2.plot(*zip(*ev), marker="o", label=p.stem)
     ax1.set(xlabel="step", ylabel="training loss", title="Training loss")
     ax2.set(xlabel="epoch", ylabel="validation loss", title="Validation loss")
+    ax2.xaxis.set_major_locator(matplotlib.ticker.MaxNLocator(integer=True))  # whole epochs only
     ax2.legend(fontsize=7)
     save_fig(fig, "training_loss")
 
