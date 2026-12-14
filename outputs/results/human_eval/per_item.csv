@@ -1,0 +1,401 @@
+id,row_id,type,system,adequacy,fluency,literal,error_type,preference,vs,bertscore_f1,comment
+tr-00052,R114,proverb,baseline,1,5,0,wrong_meaning,tie,lora_best,0.5626314878463745,Both miss finding a livelihood.
+tr-00052,R114,proverb,lora_best,1,5,0,wrong_meaning,tie,baseline,0.4248531460762024,Both miss finding a livelihood.
+tr-00128,R101,idiom,baseline,1,4,0,wrong_meaning,loss,lora_best,0.22084876894950867,Neither conveys bare subsistence.
+tr-00128,R101,idiom,lora_best,1,5,0,wrong_meaning,win,baseline,0.19009119272232056,Neither conveys bare subsistence.
+tr-00289,R162,idiom,baseline,1,2,0,wrong_meaning,loss,lora_best,0.2516540288925171,Both miss verbal distraction.
+tr-00289,R162,idiom,lora_best,1,5,0,wrong_meaning,win,baseline,0.4387730062007904,Both miss verbal distraction.
+tr-00291,R072,idiom,baseline,1,5,0,wrong_meaning,tie,lora_best,0.26180991530418396,Neither conveys boasting.
+tr-00291,R072,idiom,lora_best,1,4,0,wrong_meaning,tie,baseline,0.4606655240058899,Neither conveys boasting.
+tr-00353,R095,idiom,baseline,1,2,0,wrong_meaning,loss,lora_best,0.1487913727760315,A covers silencing others only.
+tr-00353,R095,idiom,lora_best,3,5,0,partial_meaning,win,baseline,0.47753891348838806,A covers silencing others only.
+tr-00356,R115,idiom,baseline,1,5,0,wrong_meaning,tie,lora_best,0.25816917419433594,Neither conveys ruining something.
+tr-00356,R115,idiom,lora_best,1,5,0,wrong_meaning,tie,baseline,0.2628418505191803,Neither conveys ruining something.
+tr-00417,R121,idiom,baseline,4,5,0,partial_meaning,win,lora_best,0.4357157051563263,
+tr-00417,R121,idiom,lora_best,2,5,0,partial_meaning,loss,baseline,0.4265815019607544,
+tr-00567,R035,idiom,baseline,5,5,0,none,tie,lora_best,0.8162392377853394,
+tr-00567,R035,idiom,lora_best,5,5,0,none,tie,baseline,0.8162388801574707,
+tr-00595,R017,idiom,baseline,1,3,1,literal,loss,lora_best,0.30023393034935,B omits the end of the day.
+tr-00595,R017,idiom,lora_best,2,5,0,partial_meaning,win,baseline,0.3493499457836151,B omits the end of the day.
+tr-00792,R099,idiom,baseline,1,3,0,wrong_meaning,loss,lora_best,0.1829972267150879,Both miss the temporary fix.
+tr-00792,R099,idiom,lora_best,1,5,0,wrong_meaning,win,baseline,0.40054360032081604,Both miss the temporary fix.
+tr-00866,R184,idiom,baseline,1,2,0,wrong_meaning,loss,lora_best,0.12715208530426025,Both miss feigned confusion.
+tr-00866,R184,idiom,lora_best,1,5,0,wrong_meaning,win,baseline,0.37242165207862854,Both miss feigned confusion.
+tr-00881,R120,idiom,baseline,1,5,0,wrong_meaning,tie,lora_best,0.5212268233299255,Neither means knowing what’s best.
+tr-00881,R120,idiom,lora_best,1,5,0,wrong_meaning,tie,baseline,0.4517216980457306,Neither means knowing what’s best.
+tr-00966,R205,idiom,baseline,1,5,0,wrong_meaning,tie,lora_best,0.12247621268033981,Both miss clearing water channels.
+tr-00966,R205,idiom,lora_best,1,5,0,wrong_meaning,tie,baseline,0.30886414647102356,Both miss clearing water channels.
+tr-00974,R081,idiom,baseline,1,3,1,literal,tie,lora_best,0.13165242969989777,Both miss mutual support.
+tr-00974,R081,idiom,lora_best,1,3,1,literal,tie,baseline,0.13165242969989777,Both miss mutual support.
+tr-01135,R213,idiom,baseline,1,4,0,wrong_meaning,loss,lora_best,0.32271021604537964,Neither conveys escalating danger.
+tr-01135,R213,idiom,lora_best,2,5,0,partial_meaning,win,baseline,0.30701181292533875,Neither conveys escalating danger.
+tr-01176,R209,idiom,baseline,1,4,0,wrong_meaning,loss,lora_best,0.11453678458929062,Neither says the danger passed.
+tr-01176,R209,idiom,lora_best,1,5,0,wrong_meaning,win,baseline,0.32029247283935547,Neither says the danger passed.
+tr-01305,R111,proverb,baseline,2,5,0,partial_meaning,win,lora_best,0.3274305760860443,Both miss affectionate roughness.
+tr-01305,R111,proverb,lora_best,2,2,0,wrong_meaning,loss,baseline,0.2659440338611603,Both miss affectionate roughness.
+tr-01419,R195,proverb,baseline,1,3,0,wrong_meaning,tie,lora_best,0.5042962431907654,Neither links care to reward.
+tr-01419,R195,proverb,lora_best,1,3,0,wrong_meaning,tie,baseline,0.6045193672180176,Neither links care to reward.
+tr-01492,R163,idiom,baseline,1,3,0,wrong_meaning,loss,lora_best,0.37254807353019714,Both miss crushing weight.
+tr-01492,R163,idiom,lora_best,1,5,0,wrong_meaning,win,baseline,0.5161772966384888,Both miss crushing weight.
+tr-01688,R097,idiom,baseline,3,5,0,partial_meaning,win,lora_best,0.41825854778289795,Rank alone need not imply control.
+tr-01688,R097,idiom,lora_best,2,5,0,partial_meaning,loss,baseline,0.5015998482704163,Rank alone need not imply control.
+tr-01763,R197,proverb,baseline,1,2,1,literal,loss,lora_best,0.5157033205032349,A suggests repetition only.
+tr-01763,R197,proverb,lora_best,2,4,0,partial_meaning,win,baseline,0.4827190935611725,A suggests repetition only.
+tr-01927,R045,idiom,baseline,3,3,1,literal,loss,lora_best,0.7433130741119385,B loses the sense of speed.
+tr-01927,R045,idiom,lora_best,5,5,0,none,win,baseline,0.7417528033256531,B loses the sense of speed.
+tr-01968,R074,idiom,baseline,3,3,1,literal,tie,lora_best,0.517143189907074,Use “get on someone’s nerves.”
+tr-01968,R074,idiom,lora_best,3,3,1,literal,tie,baseline,0.7106907963752747,Use “get on someone’s nerves.”
+tr-02041,R026,idiom,baseline,1,5,1,literal,loss,lora_best,0.07065499573945999,B suggests leadership indirectly.
+tr-02041,R026,idiom,lora_best,3,5,0,partial_meaning,win,baseline,0.3742474913597107,B suggests leadership indirectly.
+tr-02156,R006,idiom,baseline,1,2,0,wrong_meaning,loss,lora_best,0.11186299473047256,A misses how easily dirt shows.
+tr-02156,R006,idiom,lora_best,3,5,0,partial_meaning,win,baseline,0.3287132680416107,A misses how easily dirt shows.
+tr-02283,R158,idiom,baseline,3,5,0,partial_meaning,win,lora_best,0.048925645649433136,A omits the breach of trust.
+tr-02283,R158,idiom,lora_best,1,5,0,wrong_meaning,loss,baseline,0.10516174137592316,A omits the breach of trust.
+tr-02358,R139,idiom,baseline,1,5,0,wrong_meaning,tie,lora_best,0.2567755877971649,Neither refers to a drink.
+tr-02358,R139,idiom,lora_best,1,5,1,literal,tie,baseline,0.5047959685325623,Neither refers to a drink.
+tr-02379,R135,idiom,baseline,1,2,0,wrong_meaning,loss,lora_best,0.0786752998828888,
+tr-02379,R135,idiom,lora_best,4,5,0,partial_meaning,win,baseline,0.5717328190803528,
+tr-02433,R023,idiom,baseline,4,4,1,partial_meaning,loss,lora_best,0.5134667754173279,
+tr-02433,R023,idiom,lora_best,5,5,0,none,win,baseline,1.000002145767212,
+tr-02499,R136,idiom,baseline,3,5,0,partial_meaning,tie,lora_best,0.8786849975585938,“Open with” conveys honesty better.
+tr-02499,R136,idiom,lora_best,3,5,0,partial_meaning,tie,baseline,0.8786846399307251,“Open with” conveys honesty better.
+tr-02515,R189,idiom,baseline,5,5,0,none,win,lora_best,0.4717791676521301,
+tr-02515,R189,idiom,lora_best,4,5,0,partial_meaning,loss,baseline,0.29062652587890625,
+tr-02761,R082,idiom,baseline,1,4,0,wrong_meaning,loss,lora_best,0.3179411292076111,Neither conveys angry rejection.
+tr-02761,R082,idiom,lora_best,1,5,0,wrong_meaning,win,baseline,0.30579304695129395,Neither conveys angry rejection.
+tr-02916,R125,idiom,baseline,1,4,1,literal,loss,lora_best,0.3172047734260559,Neither conveys influencing someone.
+tr-02916,R125,idiom,lora_best,2,3,0,partial_meaning,win,baseline,0.5292901992797852,Neither conveys influencing someone.
+tr-03048,R168,idiom,baseline,5,5,0,none,win,lora_best,0.7507347464561462,
+tr-03048,R168,idiom,lora_best,4,5,0,partial_meaning,loss,baseline,0.7332888841629028,
+tr-03141,R138,idiom,baseline,4,3,0,partial_meaning,loss,lora_best,0.41642528772354126,A leaves “to” dangling.
+tr-03141,R138,idiom,lora_best,4,5,0,partial_meaning,win,baseline,0.22169847786426544,A leaves “to” dangling.
+tr-03208,R116,idiom,baseline,1,4,0,wrong_meaning,loss,lora_best,0.22586685419082642,Both miss extreme weight loss.
+tr-03208,R116,idiom,lora_best,1,5,0,wrong_meaning,win,baseline,0.1110856831073761,Both miss extreme weight loss.
+tr-03244,R012,idiom,baseline,1,5,0,wrong_meaning,tie,lora_best,0.31275105476379395,Both miss the sarcasm about scarcity.
+tr-03244,R012,idiom,lora_best,1,5,0,wrong_meaning,tie,baseline,0.2591414153575897,Both miss the sarcasm about scarcity.
+tr-03333,R002,idiom,baseline,2,5,0,partial_meaning,loss,lora_best,0.30058425664901733,A omits surface ice.
+tr-03333,R002,idiom,lora_best,4,5,0,partial_meaning,win,baseline,0.660969078540802,A omits surface ice.
+tr-03342,R008,proverb,baseline,1,3,1,literal,loss,lora_best,0.557589054107666,Both miss the point about saving.
+tr-03342,R008,proverb,lora_best,1,4,1,literal,win,baseline,0.5714729428291321,Both miss the point about saving.
+tr-03353,R217,idiom,baseline,1,4,0,wrong_meaning,loss,lora_best,0.3020855486392975,Both miss the bodily need.
+tr-03353,R217,idiom,lora_best,1,5,0,wrong_meaning,win,baseline,0.46366211771965027,Both miss the bodily need.
+tr-03365,R200,idiom,baseline,1,2,0,wrong_meaning,loss,lora_best,0.2675127685070038,A suggests affection only.
+tr-03365,R200,idiom,lora_best,3,4,0,partial_meaning,win,baseline,0.3250792324542999,A suggests affection only.
+tr-03432,R014,idiom,baseline,1,5,0,wrong_meaning,loss,lora_best,0.31097501516342163,B covers emotional pain only.
+tr-03432,R014,idiom,lora_best,3,5,0,partial_meaning,win,baseline,0.4317803978919983,B covers emotional pain only.
+tr-03441,R113,idiom,baseline,1,5,0,wrong_meaning,tie,lora_best,0.18194904923439026,Neither conveys craving.
+tr-03441,R113,idiom,lora_best,1,5,0,wrong_meaning,tie,baseline,0.24537517130374908,Neither conveys craving.
+tr-03445,R042,idiom,baseline,4,4,0,partial_meaning,win,lora_best,0.7561748623847961,B obscures the depth of love.
+tr-03445,R042,idiom,lora_best,2,3,1,literal,loss,baseline,0.5317962169647217,B obscures the depth of love.
+tr-03485,R037,idiom,baseline,2,5,0,partial_meaning,loss,lora_best,0.27436766028404236,Both omit fear of death.
+tr-03485,R037,idiom,lora_best,2,5,0,partial_meaning,win,baseline,0.3569740056991577,Both omit fear of death.
+tr-03577,R084,idiom,baseline,1,5,0,wrong_meaning,loss,lora_best,0.43403923511505127,
+tr-03577,R084,idiom,lora_best,4,5,0,partial_meaning,win,baseline,0.5360705256462097,
+tr-03672,R086,proverb,baseline,1,3,0,extra_content,loss,lora_best,0.07996398955583572,A repeats instructions.
+tr-03672,R086,proverb,lora_best,1,3,1,literal,win,baseline,0.5931510329246521,A repeats instructions.
+tr-03737,R196,idiom,baseline,5,4,0,none,win,lora_best,0.4203612804412842,B suggests a protest.
+tr-03737,R196,idiom,lora_best,2,5,0,partial_meaning,loss,baseline,0.40313827991485596,B suggests a protest.
+tr-03784,R216,idiom,baseline,1,3,0,wrong_meaning,loss,lora_best,0.2327347993850708,Neither matches either sense.
+tr-03784,R216,idiom,lora_best,1,5,0,wrong_meaning,win,baseline,0.3141983151435852,Neither matches either sense.
+tr-03866,R011,idiom,baseline,2,2,0,partial_meaning,win,lora_best,0.20927247405052185,A hints at youth only.
+tr-03866,R011,idiom,lora_best,1,5,0,wrong_meaning,loss,baseline,0.2949926555156708,A hints at youth only.
+tr-03912,R052,proverb,baseline,1,3,0,wrong_meaning,loss,lora_best,0.0898716002702713,B misses the burden of ownership.
+tr-03912,R052,proverb,lora_best,2,3,1,literal,win,baseline,0.09822175651788712,B misses the burden of ownership.
+tr-03989,R050,idiom,baseline,1,5,0,wrong_meaning,tie,lora_best,0.21571344137191772,Both miss execution by hanging.
+tr-03989,R050,idiom,lora_best,1,5,0,wrong_meaning,tie,baseline,0.20553426444530487,Both miss execution by hanging.
+tr-03992,R174,idiom,baseline,2,4,0,partial_meaning,loss,lora_best,0.2558584213256836,Both imply discarding something.
+tr-03992,R174,idiom,lora_best,2,5,0,partial_meaning,win,baseline,0.4969642162322998,Both imply discarding something.
+tr-03999,R131,proverb,baseline,1,4,0,wrong_meaning,loss,lora_best,0.14546458423137665,A changes the materials.
+tr-03999,R131,proverb,lora_best,3,4,0,partial_meaning,win,baseline,0.7480468153953552,A changes the materials.
+tr-04005,R155,idiom,baseline,5,4,0,none,loss,lora_best,0.44381263852119446,
+tr-04005,R155,idiom,lora_best,5,5,0,none,win,baseline,0.753944993019104,
+tr-04095,R214,proverb,baseline,1,5,0,wrong_meaning,loss,lora_best,0.3795925974845886,A reverses who gets hurt.
+tr-04095,R214,proverb,lora_best,3,4,1,partial_meaning,win,baseline,0.2872488796710968,A reverses who gets hurt.
+tr-04262,R106,proverb,baseline,1,3,0,wrong_meaning,loss,lora_best,0.4178605377674103,B suggests caution indirectly.
+tr-04262,R106,proverb,lora_best,3,3,1,literal,win,baseline,0.6235886812210083,B suggests caution indirectly.
+tr-04410,R047,idiom,baseline,1,5,0,wrong_meaning,tie,lora_best,0.25867417454719543,Neither conveys deep sadness.
+tr-04410,R047,idiom,lora_best,1,5,0,wrong_meaning,tie,baseline,0.30519798398017883,Neither conveys deep sadness.
+tr-04432,R051,idiom,baseline,5,4,1,none,tie,lora_best,0.5449169278144836,
+tr-04432,R051,idiom,lora_best,5,4,1,none,tie,baseline,0.5449169278144836,
+tr-04460,R016,idiom,baseline,1,5,1,literal,tie,lora_best,0.009562212973833084,Neither conveys a failed scheme.
+tr-04460,R016,idiom,lora_best,1,5,0,wrong_meaning,tie,baseline,0.10008009523153305,Neither conveys a failed scheme.
+tr-04611,R191,idiom,baseline,1,5,0,wrong_meaning,tie,lora_best,0.4228228032588959,Neither conveys crafty management.
+tr-04611,R191,idiom,lora_best,1,5,1,literal,tie,baseline,0.5801314115524292,Neither conveys crafty management.
+tr-04620,R171,idiom,baseline,2,4,0,partial_meaning,tie,lora_best,0.3143840730190277,Both miss eager acceptance.
+tr-04620,R171,idiom,lora_best,2,4,0,partial_meaning,tie,baseline,0.30040204524993896,Both miss eager acceptance.
+tr-04777,R149,idiom,baseline,1,5,0,wrong_meaning,tie,lora_best,0.4465312659740448,Neither conveys a deserted place.
+tr-04777,R149,idiom,lora_best,1,5,0,wrong_meaning,tie,baseline,0.4245939254760742,Neither conveys a deserted place.
+tr-04788,R187,idiom,baseline,5,4,0,none,loss,lora_best,0.3055119514465332,
+tr-04788,R187,idiom,lora_best,5,5,0,none,win,baseline,0.999998927116394,
+tr-04800,R127,proverb,baseline,1,5,0,extra_content,loss,lora_best,0.07604919373989105,B repeats the prompt.
+tr-04800,R127,proverb,lora_best,1,2,0,wrong_meaning,win,baseline,0.11490759998559952,B repeats the prompt.
+tr-04894,R010,idiom,baseline,1,5,0,wrong_meaning,loss,lora_best,0.36812156438827515,B suggests abandonment.
+tr-04894,R010,idiom,lora_best,5,5,0,none,win,baseline,0.8686332702636719,B suggests abandonment.
+tr-04994,R175,proverb,baseline,1,4,0,wrong_meaning,loss,lora_best,0.20757199823856354,B retains only the barley comparison.
+tr-04994,R175,proverb,lora_best,2,4,1,partial_meaning,win,baseline,0.3784211575984955,B retains only the barley comparison.
+tr-05079,R170,idiom,baseline,2,5,0,partial_meaning,win,lora_best,0.4490503966808319,A omits captivity.
+tr-05079,R170,idiom,lora_best,1,5,0,wrong_meaning,loss,baseline,0.3736647963523865,A omits captivity.
+tr-05100,R057,idiom,baseline,1,2,1,literal,loss,lora_best,0.12370451539754868,Age alone misses “unchanged.”
+tr-05100,R057,idiom,lora_best,2,5,0,partial_meaning,win,baseline,0.33226609230041504,Age alone misses “unchanged.”
+tr-05250,R133,idiom,baseline,1,4,0,wrong_meaning,loss,lora_best,0.34575155377388,Neither conveys proving someone wrong.
+tr-05250,R133,idiom,lora_best,2,5,0,partial_meaning,win,baseline,0.5578504204750061,Neither conveys proving someone wrong.
+tr-05330,R105,idiom,baseline,1,5,0,wrong_meaning,tie,lora_best,0.1889953315258026,Neither means being superfluous.
+tr-05330,R105,idiom,lora_best,1,5,0,wrong_meaning,tie,baseline,0.37409812211990356,Neither means being superfluous.
+tr-05333,R102,idiom,baseline,1,5,0,wrong_meaning,tie,lora_best,0.4249495565891266,Neither expresses willing sacrifice.
+tr-05333,R102,idiom,lora_best,1,5,0,wrong_meaning,tie,baseline,0.3631267845630646,Neither expresses willing sacrifice.
+tr-05406,R147,idiom,baseline,5,5,0,none,tie,lora_best,0.3303321599960327,
+tr-05406,R147,idiom,lora_best,5,5,0,none,tie,baseline,0.4030732810497284,
+tr-05525,R071,proverb,baseline,1,3,0,wrong_meaning,loss,lora_best,0.4407941699028015,B misses the helpless person.
+tr-05525,R071,proverb,lora_best,2,5,1,literal,win,baseline,0.6875353455543518,B misses the helpless person.
+tr-05588,R093,proverb,baseline,1,5,0,wrong_meaning,loss,lora_best,0.2574356496334076,A leaves the lesson implicit.
+tr-05588,R093,proverb,lora_best,3,5,1,literal,win,baseline,0.9625605940818787,A leaves the lesson implicit.
+tr-05666,R215,idiom,baseline,1,5,0,wrong_meaning,tie,lora_best,0.18743152916431427,Both omit hidden motives.
+tr-05666,R215,idiom,lora_best,1,5,0,wrong_meaning,tie,baseline,0.41745510697364807,Both omit hidden motives.
+tr-05673,R166,idiom,baseline,5,5,0,none,win,lora_best,0.23703771829605103,
+tr-05673,R166,idiom,lora_best,4,5,0,partial_meaning,loss,baseline,0.2161969244480133,
+tr-05824,R143,idiom,baseline,1,3,0,wrong_meaning,loss,lora_best,0.17910538613796234,A loses the warning.
+tr-05824,R143,idiom,lora_best,5,4,0,none,win,baseline,0.34058091044425964,A loses the warning.
+tr-05828,R030,idiom,baseline,5,5,0,none,tie,lora_best,0.9999985694885254,
+tr-05828,R030,idiom,lora_best,5,5,0,none,tie,baseline,0.9999985694885254,
+tr-05850,R039,proverb,baseline,1,5,0,wrong_meaning,loss,lora_best,0.27897748351097107,B omits separation from loved ones.
+tr-05850,R039,proverb,lora_best,3,3,1,literal,win,baseline,0.39554280042648315,B omits separation from loved ones.
+tr-05951,R207,idiom,baseline,1,4,0,wrong_meaning,loss,lora_best,0.17307232320308685,Neither captures self-doubt.
+tr-05951,R207,idiom,lora_best,1,5,0,wrong_meaning,win,baseline,0.18298381567001343,Neither captures self-doubt.
+tr-05960,R119,idiom,baseline,1,5,1,literal,loss,lora_best,0.19977666437625885,B suggests indifference indirectly.
+tr-05960,R119,idiom,lora_best,3,5,1,literal,win,baseline,0.33049532771110535,B suggests indifference indirectly.
+tr-05973,R015,idiom,baseline,1,5,0,wrong_meaning,tie,lora_best,0.29616832733154297,Neither means catching a glimpse.
+tr-05973,R015,idiom,lora_best,1,5,0,wrong_meaning,tie,baseline,0.24916036427021027,Neither means catching a glimpse.
+tr-06104,R080,proverb,baseline,1,5,0,wrong_meaning,win,lora_best,0.24292422831058502,Both miss daily variation.
+tr-06104,R080,proverb,lora_best,1,4,0,wrong_meaning,loss,baseline,0.39435479044914246,Both miss daily variation.
+tr-06153,R009,idiom,baseline,1,5,0,wrong_meaning,tie,lora_best,0.3593069911003113,Neither conveys a threat.
+tr-06153,R009,idiom,lora_best,1,5,0,wrong_meaning,tie,baseline,0.3437834084033966,Neither conveys a threat.
+tr-06258,R020,idiom,baseline,2,5,0,partial_meaning,win,lora_best,0.31122079491615295,A hints at a claim to a share.
+tr-06258,R020,idiom,lora_best,1,5,0,wrong_meaning,loss,baseline,0.25890833139419556,A hints at a claim to a share.
+tr-06290,R027,idiom,baseline,3,3,0,partial_meaning,loss,lora_best,0.2655869722366333,B covers appearance only.
+tr-06290,R027,idiom,lora_best,3,5,0,partial_meaning,win,baseline,0.4189256727695465,B covers appearance only.
+tr-06370,R130,proverb,baseline,1,2,0,wrong_meaning,loss,lora_best,0.13217899203300476,Both miss punishment before the act.
+tr-06370,R130,proverb,lora_best,1,3,0,wrong_meaning,win,baseline,0.1944647580385208,Both miss punishment before the act.
+tr-06406,R098,idiom,baseline,1,5,0,wrong_meaning,tie,lora_best,0.24695168435573578,Neither conveys making amends.
+tr-06406,R098,idiom,lora_best,1,5,0,wrong_meaning,tie,baseline,0.14604906737804413,Neither conveys making amends.
+tr-06453,R151,idiom,baseline,1,3,0,wrong_meaning,loss,lora_best,0.4464355707168579,Neither matches a listed sense.
+tr-06453,R151,idiom,lora_best,1,4,0,wrong_meaning,win,baseline,0.37457239627838135,Neither matches a listed sense.
+tr-06518,R104,idiom,baseline,2,5,1,literal,loss,lora_best,0.5187066197395325,B suggests recognizing a benefit.
+tr-06518,R104,idiom,lora_best,4,5,0,partial_meaning,win,baseline,0.7365319728851318,B suggests recognizing a benefit.
+tr-06539,R055,idiom,baseline,3,5,0,partial_meaning,loss,lora_best,0.8748231530189514,B implies success.
+tr-06539,R055,idiom,lora_best,4,5,0,partial_meaning,win,baseline,0.5332078337669373,B implies success.
+tr-06559,R066,idiom,baseline,2,5,1,literal,win,lora_best,0.07231485843658447,B omits blaming others.
+tr-06559,R066,idiom,lora_best,1,5,0,wrong_meaning,loss,baseline,0.15317022800445557,B omits blaming others.
+tr-06586,R004,proverb,baseline,2,4,1,literal,loss,lora_best,0.5198939442634583,“Job” narrows the meaning.
+tr-06586,R004,proverb,lora_best,3,5,0,partial_meaning,win,baseline,0.5679571628570557,“Job” narrows the meaning.
+tr-06609,R148,proverb,baseline,1,5,0,wrong_meaning,loss,lora_best,0.6838130354881287,B changes loss to fault.
+tr-06609,R148,proverb,lora_best,4,5,0,partial_meaning,win,baseline,0.8383814096450806,B changes loss to fault.
+tr-06701,R048,idiom,baseline,1,5,0,wrong_meaning,loss,lora_best,0.36343616247177124,
+tr-06701,R048,idiom,lora_best,4,5,0,partial_meaning,win,baseline,0.8187745809555054,
+tr-06897,R077,idiom,baseline,1,5,0,wrong_meaning,tie,lora_best,0.4092818796634674,Neither conveys loss of meaning.
+tr-06897,R077,idiom,lora_best,1,5,0,wrong_meaning,tie,baseline,0.34926551580429077,Neither conveys loss of meaning.
+tr-06902,R034,idiom,baseline,1,5,0,wrong_meaning,loss,lora_best,0.4409601390361786,A misses the sense of distress.
+tr-06902,R034,idiom,lora_best,3,5,0,partial_meaning,win,baseline,0.6216112971305847,A misses the sense of distress.
+tr-06936,R112,idiom,baseline,3,5,0,partial_meaning,win,lora_best,0.4887736737728119,B captures one sense loosely.
+tr-06936,R112,idiom,lora_best,2,4,1,literal,loss,baseline,0.49787572026252747,B captures one sense loosely.
+tr-06963,R059,idiom,baseline,1,5,0,wrong_meaning,loss,lora_best,0.1870589405298233,
+tr-06963,R059,idiom,lora_best,4,5,0,partial_meaning,win,baseline,0.2514103651046753,
+tr-06965,R049,idiom,baseline,1,5,0,wrong_meaning,tie,lora_best,0.2161669135093689,Neither means ruining something.
+tr-06965,R049,idiom,lora_best,1,5,0,wrong_meaning,tie,baseline,0.32469427585601807,Neither means ruining something.
+tr-06979,R169,idiom,baseline,1,5,0,wrong_meaning,loss,lora_best,0.3810098469257355,A reverses who feels distress.
+tr-06979,R169,idiom,lora_best,2,5,0,partial_meaning,win,baseline,0.3780079782009125,A reverses who feels distress.
+tr-07066,R061,proverb,baseline,1,5,0,wrong_meaning,win,lora_best,0.4762381911277771,Neither conveys divided responsibility.
+tr-07066,R061,proverb,lora_best,1,4,0,wrong_meaning,loss,baseline,0.5386465191841125,Neither conveys divided responsibility.
+tr-07109,R190,idiom,baseline,1,5,0,wrong_meaning,loss,lora_best,0.12448570877313614,A describes personal desperation.
+tr-07109,R190,idiom,lora_best,2,5,0,partial_meaning,win,baseline,0.18253140151500702,A describes personal desperation.
+tr-07130,R092,idiom,baseline,2,5,0,partial_meaning,loss,lora_best,0.33153045177459717,A reverses the roles.
+tr-07130,R092,idiom,lora_best,5,4,0,none,win,baseline,0.7595736980438232,A reverses the roles.
+tr-07174,R053,idiom,baseline,4,3,0,extra_content,loss,lora_best,0.22447362542152405,B adds an unrelated gloss.
+tr-07174,R053,idiom,lora_best,5,5,0,none,win,baseline,0.42163795232772827,B adds an unrelated gloss.
+tr-07212,R117,proverb,baseline,2,3,1,literal,loss,lora_best,0.4911155104637146,Both omit expertise.
+tr-07212,R117,proverb,lora_best,2,4,1,literal,win,baseline,0.3973269760608673,Both omit expertise.
+tr-07329,R181,idiom,baseline,1,5,1,literal,loss,lora_best,0.07614313066005707,B overstates the difficulty.
+tr-07329,R181,idiom,lora_best,3,5,0,partial_meaning,win,baseline,0.35449904203414917,B overstates the difficulty.
+tr-07335,R122,idiom,baseline,2,5,0,partial_meaning,win,lora_best,0.2217503935098648,A hints at duty.
+tr-07335,R122,idiom,lora_best,2,5,0,partial_meaning,loss,baseline,0.3713953495025635,A hints at duty.
+tr-07341,R068,idiom,baseline,4,5,0,partial_meaning,loss,lora_best,0.5067390203475952,
+tr-07341,R068,idiom,lora_best,5,5,0,none,win,baseline,0.7506245374679565,
+tr-07456,R089,proverb,baseline,1,2,0,extra_content,loss,lora_best,0.152191624045372,B includes prompt text.
+tr-07456,R089,proverb,lora_best,2,5,0,partial_meaning,win,baseline,0.5756165385246277,B includes prompt text.
+tr-07575,R003,idiom,baseline,1,5,0,wrong_meaning,tie,lora_best,0.1442638337612152,Neither means worthless.
+tr-07575,R003,idiom,lora_best,1,5,0,wrong_meaning,tie,baseline,0.22755461931228638,Neither means worthless.
+tr-07704,R145,idiom,baseline,1,5,0,wrong_meaning,tie,lora_best,0.3345213830471039,Neither conveys rudeness.
+tr-07704,R145,idiom,lora_best,1,5,0,wrong_meaning,tie,baseline,0.5092359185218811,Neither conveys rudeness.
+tr-07726,R013,idiom,baseline,4,5,0,partial_meaning,win,lora_best,0.06478014588356018,A softens the emotional pain.
+tr-07726,R013,idiom,lora_best,2,5,0,partial_meaning,loss,baseline,0.25450441241264343,A softens the emotional pain.
+tr-07820,R088,idiom,baseline,1,5,0,wrong_meaning,loss,lora_best,0.32756689190864563,B implies blood loss.
+tr-07820,R088,idiom,lora_best,5,5,0,none,win,baseline,1.000002145767212,B implies blood loss.
+tr-07854,R124,idiom,baseline,3,3,0,partial_meaning,loss,lora_best,0.562106728553772,B mixes different senses.
+tr-07854,R124,idiom,lora_best,3,5,0,partial_meaning,win,baseline,0.6763782501220703,B mixes different senses.
+tr-07875,R123,idiom,baseline,1,3,0,wrong_meaning,loss,lora_best,0.32080915570259094,Both miss brazen persistence.
+tr-07875,R123,idiom,lora_best,1,5,0,wrong_meaning,win,baseline,0.22426173090934753,Both miss brazen persistence.
+tr-07891,R165,proverb,baseline,1,3,0,wrong_meaning,loss,lora_best,0.30201950669288635,Neither conveys shameless self-interest.
+tr-07891,R165,proverb,lora_best,2,4,0,partial_meaning,win,baseline,0.4446786046028137,Neither conveys shameless self-interest.
+tr-07929,R110,idiom,baseline,5,5,0,none,tie,lora_best,0.5601558685302734,
+tr-07929,R110,idiom,lora_best,5,5,0,none,tie,baseline,0.9999996423721313,
+tr-08077,R033,idiom,baseline,1,5,1,literal,loss,lora_best,0.32455724477767944,A misreads “kayıtsız.”
+tr-08077,R033,idiom,lora_best,5,5,0,none,win,baseline,0.6742758750915527,A misreads “kayıtsız.”
+tr-08087,R018,proverb,baseline,1,4,0,wrong_meaning,loss,lora_best,0.41296958923339844,A hints at an eruption.
+tr-08087,R018,proverb,lora_best,2,3,1,literal,win,baseline,0.47431594133377075,A hints at an eruption.
+tr-08102,R032,idiom,baseline,5,5,0,none,win,lora_best,0.7870751023292542,A omits the intended victim.
+tr-08102,R032,idiom,lora_best,3,4,1,literal,loss,baseline,0.796048641204834,A omits the intended victim.
+tr-08105,R203,idiom,baseline,1,5,0,wrong_meaning,tie,lora_best,0.42228424549102783,Neither conveys cheating.
+tr-08105,R203,idiom,lora_best,1,5,0,wrong_meaning,tie,baseline,0.34752726554870605,Neither conveys cheating.
+tr-08213,R031,idiom,baseline,1,5,0,wrong_meaning,loss,lora_best,0.5088421106338501,A hints at independence.
+tr-08213,R031,idiom,lora_best,2,5,1,literal,win,baseline,1.0,A hints at independence.
+tr-08401,R218,idiom,baseline,2,2,1,literal,win,lora_best,0.3513389527797699,A omits protection from envy.
+tr-08401,R218,idiom,lora_best,1,5,0,wrong_meaning,loss,baseline,0.18329176306724548,A omits protection from envy.
+tr-08473,R021,idiom,baseline,3,4,0,partial_meaning,loss,lora_best,0.3308142423629761,A lacks the action.
+tr-08473,R021,idiom,lora_best,5,5,0,none,win,baseline,0.813126802444458,A lacks the action.
+tr-08523,R028,proverb,baseline,3,5,1,literal,win,lora_best,0.7142319083213806,A hints at a challenge.
+tr-08523,R028,proverb,lora_best,1,4,0,wrong_meaning,loss,baseline,0.32299381494522095,A hints at a challenge.
+tr-08600,R022,idiom,baseline,1,5,0,wrong_meaning,loss,lora_best,0.5012738704681396,Neither conveys a severe beating.
+tr-08600,R022,idiom,lora_best,2,5,0,partial_meaning,win,baseline,0.51161128282547,Neither conveys a severe beating.
+tr-08612,R202,proverb,baseline,1,4,0,wrong_meaning,loss,lora_best,0.32510465383529663,A leaves small favors implicit.
+tr-08612,R202,proverb,lora_best,3,4,1,literal,win,baseline,0.3666386306285858,A leaves small favors implicit.
+tr-08616,R154,idiom,baseline,1,5,0,wrong_meaning,loss,lora_best,0.4363764524459839,B misreads “konak.”
+tr-08616,R154,idiom,lora_best,5,5,0,none,win,baseline,0.8835166096687317,B misreads “konak.”
+tr-08640,R198,idiom,baseline,1,5,0,wrong_meaning,tie,lora_best,0.5195291638374329,Both miss fiery redness.
+tr-08640,R198,idiom,lora_best,1,5,0,wrong_meaning,tie,baseline,0.5138633847236633,Both miss fiery redness.
+tr-08643,R069,proverb,baseline,1,2,0,wrong_meaning,loss,lora_best,0.4218057096004486,Both misidentify whom to fear.
+tr-08643,R069,proverb,lora_best,1,5,0,wrong_meaning,win,baseline,0.5056964755058289,Both misidentify whom to fear.
+tr-08659,R096,idiom,baseline,1,5,0,wrong_meaning,loss,lora_best,0.28400012850761414,Neither conveys a sudden sprint.
+tr-08659,R096,idiom,lora_best,2,5,0,partial_meaning,win,baseline,0.3523034155368805,Neither conveys a sudden sprint.
+tr-08711,R177,proverb,baseline,1,3,0,extra_content,loss,lora_best,0.2226099967956543,Both miss temporary flattery.
+tr-08711,R177,proverb,lora_best,1,4,0,wrong_meaning,win,baseline,0.5633978843688965,Both miss temporary flattery.
+tr-08770,R024,idiom,baseline,2,2,0,partial_meaning,win,lora_best,0.11927197873592377,Both miss loss of mobility.
+tr-08770,R024,idiom,lora_best,1,5,0,wrong_meaning,loss,baseline,0.5247831344604492,Both miss loss of mobility.
+tr-08795,R201,proverb,baseline,1,4,0,wrong_meaning,loss,lora_best,0.3389814496040344,B misdirects the advice.
+tr-08795,R201,proverb,lora_best,2,3,0,wrong_meaning,win,baseline,0.7134429812431335,B misdirects the advice.
+tr-08820,R128,idiom,baseline,1,5,0,wrong_meaning,loss,lora_best,0.1665819138288498,B suggests eavesdropping.
+tr-08820,R128,idiom,lora_best,2,5,0,partial_meaning,win,baseline,0.41121330857276917,B suggests eavesdropping.
+tr-08839,R156,idiom,baseline,1,5,0,wrong_meaning,tie,lora_best,0.441001832485199,Both omit incubating eggs.
+tr-08839,R156,idiom,lora_best,1,5,0,wrong_meaning,tie,baseline,0.352730393409729,Both omit incubating eggs.
+tr-08894,R210,idiom,baseline,2,5,0,partial_meaning,loss,lora_best,0.3415602445602417,A can describe a stranded vessel.
+tr-08894,R210,idiom,lora_best,4,5,0,partial_meaning,win,baseline,0.2614472210407257,A can describe a stranded vessel.
+tr-09054,R144,idiom,baseline,1,4,0,wrong_meaning,loss,lora_best,0.2649608254432678,Both miss prolonging the talk.
+tr-09054,R144,idiom,lora_best,1,5,0,wrong_meaning,win,baseline,0.32980066537857056,Both miss prolonging the talk.
+tr-09188,R062,idiom,baseline,1,5,0,wrong_meaning,tie,lora_best,0.15803785622119904,Both omit being killed.
+tr-09188,R062,idiom,lora_best,1,5,0,wrong_meaning,tie,baseline,0.3660446107387543,Both omit being killed.
+tr-09224,R056,idiom,baseline,1,3,0,wrong_meaning,loss,lora_best,0.16830497980117798,Neither means telling lies.
+tr-09224,R056,idiom,lora_best,1,5,0,wrong_meaning,win,baseline,0.486174076795578,Neither means telling lies.
+tr-09265,R073,idiom,baseline,3,4,1,literal,loss,lora_best,0.7258312106132507,Both leave the spending vague.
+tr-09265,R073,idiom,lora_best,3,4,1,literal,win,baseline,0.9127548933029175,Both leave the spending vague.
+tr-09323,R054,idiom,baseline,1,5,0,wrong_meaning,tie,lora_best,0.393507182598114,Both miss the secret signal.
+tr-09323,R054,idiom,lora_best,1,5,0,wrong_meaning,tie,baseline,0.31628090143203735,Both miss the secret signal.
+tr-09333,R178,idiom,baseline,1,5,0,wrong_meaning,loss,lora_best,0.18390168249607086,B covers worry only.
+tr-09333,R178,idiom,lora_best,3,5,0,partial_meaning,win,baseline,0.5090243220329285,B covers worry only.
+tr-09354,R188,idiom,baseline,2,5,0,partial_meaning,tie,lora_best,0.3477712869644165,Both reverse who feels pity.
+tr-09354,R188,idiom,lora_best,2,5,0,partial_meaning,tie,baseline,0.40415892004966736,Both reverse who feels pity.
+tr-09499,R132,idiom,baseline,2,5,0,partial_meaning,win,lora_best,0.516293466091156,B misses making a fool of oneself.
+tr-09499,R132,idiom,lora_best,1,5,0,wrong_meaning,loss,baseline,0.4762265384197235,B misses making a fool of oneself.
+tr-09517,R107,idiom,baseline,1,5,0,wrong_meaning,loss,lora_best,0.014037128537893295,A is too specific.
+tr-09517,R107,idiom,lora_best,2,5,0,partial_meaning,win,baseline,0.46568500995635986,A is too specific.
+tr-09575,R212,idiom,baseline,5,5,0,none,tie,lora_best,0.597266435623169,
+tr-09575,R212,idiom,lora_best,5,5,0,none,tie,baseline,1.0000028610229492,
+tr-09744,R204,idiom,baseline,1,5,0,wrong_meaning,tie,lora_best,0.2376253753900528,Neither conveys variety or quantity.
+tr-09744,R204,idiom,lora_best,1,5,0,wrong_meaning,tie,baseline,0.07067441940307617,Neither conveys variety or quantity.
+tr-09811,R063,idiom,baseline,1,3,1,literal,win,lora_best,0.09818043559789658,Neither conveys stubbornness.
+tr-09811,R063,idiom,lora_best,1,2,0,wrong_meaning,loss,baseline,0.11226453632116318,Neither conveys stubbornness.
+tr-09824,R109,idiom,baseline,1,4,0,wrong_meaning,loss,lora_best,0.36286333203315735,Both miss obtaining an ID.
+tr-09824,R109,idiom,lora_best,1,5,0,wrong_meaning,win,baseline,0.3691895008087158,Both miss obtaining an ID.
+tr-09930,R194,idiom,baseline,1,2,0,wrong_meaning,loss,lora_best,0.25388601422309875,Both miss habitual slander.
+tr-09930,R194,idiom,lora_best,1,5,0,wrong_meaning,win,baseline,0.19253578782081604,Both miss habitual slander.
+tr-09948,R085,idiom,baseline,1,3,1,literal,tie,lora_best,0.25109320878982544,Neither conveys lack of evidence.
+tr-09948,R085,idiom,lora_best,1,5,0,wrong_meaning,tie,baseline,0.40557825565338135,Neither conveys lack of evidence.
+tr-10214,R118,idiom,baseline,1,5,0,wrong_meaning,tie,lora_best,0.29139748215675354,Neither means turning red.
+tr-10214,R118,idiom,lora_best,1,5,0,wrong_meaning,tie,baseline,0.14868295192718506,Neither means turning red.
+tr-10263,R067,proverb,baseline,3,3,1,literal,loss,lora_best,0.4844011962413788,B better emphasizes completion.
+tr-10263,R067,proverb,lora_best,4,4,1,partial_meaning,win,baseline,0.6478187441825867,B better emphasizes completion.
+tr-10378,R091,idiom,baseline,1,5,0,wrong_meaning,loss,lora_best,0.3813983201980591,
+tr-10378,R091,idiom,lora_best,4,5,0,partial_meaning,win,baseline,1.0,
+tr-10386,R046,idiom,baseline,1,4,0,wrong_meaning,loss,lora_best,0.3387187123298645,Both reverse the idea of pursuit.
+tr-10386,R046,idiom,lora_best,1,5,0,wrong_meaning,win,baseline,0.5036171078681946,Both reverse the idea of pursuit.
+tr-10418,R183,idiom,baseline,1,2,0,wrong_meaning,loss,lora_best,0.32166486978530884,Neither conveys exaggeration.
+tr-10418,R183,idiom,lora_best,1,5,0,wrong_meaning,win,baseline,0.457247257232666,Neither conveys exaggeration.
+tr-10463,R160,idiom,baseline,1,5,1,literal,tie,lora_best,0.24892973899841309,Neither means making a gaffe.
+tr-10463,R160,idiom,lora_best,1,5,0,wrong_meaning,tie,baseline,0.19706755876541138,Neither means making a gaffe.
+tr-10484,R103,proverb,baseline,2,3,0,partial_meaning,win,lora_best,0.4435756802558899,Both miss illegal dealings.
+tr-10484,R103,proverb,lora_best,1,2,0,wrong_meaning,loss,baseline,0.313274085521698,Both miss illegal dealings.
+tr-10621,R141,idiom,baseline,1,2,0,wrong_meaning,loss,lora_best,0.07083863765001297,Both miss disbelief.
+tr-10621,R141,idiom,lora_best,1,5,0,wrong_meaning,win,baseline,0.39154571294784546,Both miss disbelief.
+tr-10694,R157,idiom,baseline,2,5,0,partial_meaning,loss,lora_best,0.3174000680446625,B captures exclusion only.
+tr-10694,R157,idiom,lora_best,3,5,0,partial_meaning,win,baseline,0.18397971987724304,B captures exclusion only.
+tr-10765,R065,idiom,baseline,1,5,0,wrong_meaning,loss,lora_best,0.4207589328289032,A names a different prayer.
+tr-10765,R065,idiom,lora_best,2,5,0,partial_meaning,win,baseline,0.2977847456932068,A names a different prayer.
+tr-10768,R161,idiom,baseline,4,5,0,partial_meaning,win,lora_best,0.5945637226104736,
+tr-10768,R161,idiom,lora_best,1,5,0,wrong_meaning,loss,baseline,0.2324049472808838,
+tr-10837,R167,idiom,baseline,1,5,0,wrong_meaning,tie,lora_best,0.24248242378234863,Neither means slipping away.
+tr-10837,R167,idiom,lora_best,1,5,0,wrong_meaning,tie,baseline,0.2856200933456421,Neither means slipping away.
+tr-10885,R140,idiom,baseline,4,5,0,extra_content,loss,lora_best,0.3353562355041504,A adds gestures.
+tr-10885,R140,idiom,lora_best,4,5,0,partial_meaning,win,baseline,0.5078345537185669,A adds gestures.
+tr-10922,R152,idiom,baseline,4,4,0,partial_meaning,win,lora_best,0.25695571303367615,A is too broad.
+tr-10922,R152,idiom,lora_best,3,5,0,partial_meaning,loss,baseline,0.3098353445529938,A is too broad.
+tr-10933,R180,idiom,baseline,4,5,0,extra_content,loss,lora_best,0.7342929244041443,A adds comfort.
+tr-10933,R180,idiom,lora_best,5,5,0,none,win,baseline,1.0000007152557373,A adds comfort.
+tr-10937,R220,proverb,baseline,1,2,0,wrong_meaning,loss,lora_best,0.38452452421188354,B leaves the lesson implicit.
+tr-10937,R220,proverb,lora_best,3,4,1,literal,win,baseline,0.6639420390129089,B leaves the lesson implicit.
+tr-10965,R005,proverb,baseline,2,5,0,partial_meaning,loss,lora_best,0.6120890378952026,B loses reciprocity.
+tr-10965,R005,proverb,lora_best,5,5,0,none,win,baseline,0.9275131821632385,B loses reciprocity.
+tr-11025,R173,idiom,baseline,1,5,0,wrong_meaning,tie,lora_best,0.5686621069908142,Neither means failing a student.
+tr-11025,R173,idiom,lora_best,1,4,0,wrong_meaning,tie,baseline,0.4785453975200653,Neither means failing a student.
+tr-11151,R192,idiom,baseline,1,3,1,literal,loss,lora_best,-0.016668185591697693,Both miss inappropriate behavior.
+tr-11151,R192,idiom,lora_best,1,5,0,wrong_meaning,win,baseline,0.21561561524868011,Both miss inappropriate behavior.
+tr-11184,R129,idiom,baseline,1,3,0,wrong_meaning,loss,lora_best,0.23054341971874237,Neither identifies a funeral.
+tr-11184,R129,idiom,lora_best,2,2,0,partial_meaning,win,baseline,0.4147604703903198,Neither identifies a funeral.
+tr-11272,R038,idiom,baseline,2,3,0,partial_meaning,win,lora_best,0.1204812079668045,Neither clearly conveys digression.
+tr-11272,R038,idiom,lora_best,1,5,0,wrong_meaning,loss,baseline,0.3168039321899414,Neither clearly conveys digression.
+tr-11297,R172,idiom,baseline,5,5,0,none,tie,lora_best,1.0,
+tr-11297,R172,idiom,lora_best,5,5,0,none,tie,baseline,1.0,
+tr-11307,R087,idiom,baseline,1,5,1,literal,tie,lora_best,0.30815181136131287,Both miss “to urinate.”
+tr-11307,R087,idiom,lora_best,1,5,1,literal,tie,baseline,0.428835391998291,Both miss “to urinate.”
+tr-11468,R159,idiom,baseline,4,5,0,partial_meaning,loss,lora_best,0.5293195247650146,
+tr-11468,R159,idiom,lora_best,5,5,0,none,win,baseline,0.6723653078079224,
+tr-11671,R044,idiom,baseline,2,5,0,partial_meaning,loss,lora_best,0.35015973448753357,Both miss arbitration.
+tr-11671,R044,idiom,lora_best,2,5,0,partial_meaning,win,baseline,0.6875318288803101,Both miss arbitration.
+tr-11801,R079,idiom,baseline,1,5,0,wrong_meaning,tie,lora_best,0.2943809926509857,The thing itself develops flavor.
+tr-11801,R079,idiom,lora_best,1,5,0,wrong_meaning,tie,baseline,0.2810109853744507,The thing itself develops flavor.
+tr-11931,R075,idiom,baseline,1,2,0,wrong_meaning,loss,lora_best,0.43143606185913086,B repeats “goodwill.”
+tr-11931,R075,idiom,lora_best,5,5,0,none,win,baseline,0.8349603414535522,B repeats “goodwill.”
+tr-11995,R108,idiom,baseline,1,5,0,wrong_meaning,loss,lora_best,0.3129904866218567,A suggests suspicion more than anger.
+tr-11995,R108,idiom,lora_best,3,5,0,partial_meaning,win,baseline,0.3435714840888977,A suggests suspicion more than anger.
+tr-12028,R070,idiom,baseline,4,5,0,partial_meaning,tie,lora_best,0.5449596643447876,
+tr-12028,R070,idiom,lora_best,4,5,0,partial_meaning,tie,baseline,1.0,
+tr-12048,R219,idiom,baseline,1,5,0,wrong_meaning,loss,lora_best,0.24173760414123535,A misses dismissal.
+tr-12048,R219,idiom,lora_best,5,5,0,none,win,baseline,0.5063625574111938,A misses dismissal.
+tr-12104,R137,idiom,baseline,2,5,0,partial_meaning,loss,lora_best,0.326869398355484,Both omit the deliberate trap.
+tr-12104,R137,idiom,lora_best,2,5,0,partial_meaning,win,baseline,0.6524487137794495,Both omit the deliberate trap.
+tr-12110,R126,idiom,baseline,1,5,0,wrong_meaning,loss,lora_best,0.4491662085056305,Kicking alone misses dribbling.
+tr-12110,R126,idiom,lora_best,2,5,0,partial_meaning,win,baseline,0.5151576995849609,Kicking alone misses dribbling.
+tr-12156,R036,idiom,baseline,1,5,0,wrong_meaning,loss,lora_best,0.48594555258750916,A leaves the opportunity implicit.
+tr-12156,R036,idiom,lora_best,2,5,1,literal,win,baseline,0.8842592835426331,A leaves the opportunity implicit.
+tr-12194,R007,idiom,baseline,1,3,0,wrong_meaning,win,lora_best,0.45255234837532043,B suggests support only indirectly.
+tr-12194,R007,idiom,lora_best,3,5,1,literal,loss,baseline,0.5975726246833801,B suggests support only indirectly.
+tr-12266,R211,proverb,baseline,1,3,0,wrong_meaning,loss,lora_best,0.4055764973163605,B misses regret after ignoring advice.
+tr-12266,R211,proverb,lora_best,2,2,0,partial_meaning,win,baseline,0.4594280421733856,B misses regret after ignoring advice.
+tr-12267,R019,idiom,baseline,1,4,0,wrong_meaning,loss,lora_best,0.07049218565225601,Neither conveys payment or spending.
+tr-12267,R019,idiom,lora_best,1,5,0,wrong_meaning,win,baseline,0.22983674705028534,Neither conveys payment or spending.
+tr-12312,R041,proverb,baseline,1,3,0,wrong_meaning,loss,lora_best,0.42734822630882263,B hints at frank dealing.
+tr-12312,R041,proverb,lora_best,3,4,1,literal,win,baseline,0.5057014226913452,B hints at frank dealing.
+tr-12436,R208,idiom,baseline,1,3,1,literal,loss,lora_best,0.14342190325260162,Neither conveys being unbeatable.
+tr-12436,R208,idiom,lora_best,1,5,0,wrong_meaning,win,baseline,-0.02464434877038002,Neither conveys being unbeatable.
+tr-12453,R150,idiom,baseline,1,5,1,literal,loss,lora_best,0.46444329619407654,A treats days as suns.
+tr-12453,R150,idiom,lora_best,4,5,0,partial_meaning,win,baseline,0.3158472180366516,A treats days as suns.
+tr-12555,R185,idiom,baseline,1,4,0,wrong_meaning,loss,lora_best,0.2891983389854431,A reverses who vetoes whom.
+tr-12555,R185,idiom,lora_best,2,5,0,partial_meaning,win,baseline,0.5778601765632629,A reverses who vetoes whom.
+tr-12600,R193,idiom,baseline,1,3,1,literal,loss,lora_best,0.2281225025653839,B invents a cause.
+tr-12600,R193,idiom,lora_best,2,5,0,partial_meaning,win,baseline,0.19523464143276215,B invents a cause.
+tr-12721,R094,idiom,baseline,1,4,0,wrong_meaning,loss,lora_best,0.1729578971862793,Neither conveys punishment.
+tr-12721,R094,idiom,lora_best,1,5,0,wrong_meaning,win,baseline,0.4914386570453644,Neither conveys punishment.
+tr-12908,R182,idiom,baseline,5,4,0,none,win,lora_best,0.5586559772491455,
+tr-12908,R182,idiom,lora_best,4,5,0,partial_meaning,loss,baseline,0.6288776397705078,
+tr-13085,R029,idiom,baseline,4,5,1,partial_meaning,win,lora_best,0.591046929359436,A misses parting over differences.
+tr-13085,R029,idiom,lora_best,2,5,0,partial_meaning,loss,baseline,0.39665138721466064,A misses parting over differences.
+tr-13187,R100,proverb,baseline,1,3,0,wrong_meaning,loss,lora_best,0.3575238585472107,Both miss the value of peace.
+tr-13187,R100,proverb,lora_best,1,4,0,wrong_meaning,win,baseline,0.44837406277656555,Both miss the value of peace.
+tr-13417,R146,idiom,baseline,3,5,0,partial_meaning,win,lora_best,0.1589624434709549,The time has already expired.
+tr-13417,R146,idiom,lora_best,2,5,0,partial_meaning,loss,baseline,0.3276124596595764,The time has already expired.
