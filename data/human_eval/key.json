@@ -1,0 +1,1332 @@
+{
+  "seed": 42,
+  "split": "test",
+  "systems": {
+    "baseline": "baseline",
+    "finetuned": "lora_best"
+  },
+  "n_items": 200,
+  "n_repeats": 20,
+  "rows": {
+    "R001": {
+      "id": "tr-07066",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": "R061"
+    },
+    "R002": {
+      "id": "tr-03333",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R003": {
+      "id": "tr-07575",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R004": {
+      "id": "tr-06586",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R005": {
+      "id": "tr-10965",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R006": {
+      "id": "tr-02156",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R007": {
+      "id": "tr-12194",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R008": {
+      "id": "tr-03342",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R009": {
+      "id": "tr-06153",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R010": {
+      "id": "tr-04894",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R011": {
+      "id": "tr-03866",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R012": {
+      "id": "tr-03244",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R013": {
+      "id": "tr-07726",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R014": {
+      "id": "tr-03432",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R015": {
+      "id": "tr-05973",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R016": {
+      "id": "tr-04460",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R017": {
+      "id": "tr-00595",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R018": {
+      "id": "tr-08087",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R019": {
+      "id": "tr-12267",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R020": {
+      "id": "tr-06258",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R021": {
+      "id": "tr-08473",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R022": {
+      "id": "tr-08600",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R023": {
+      "id": "tr-02433",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R024": {
+      "id": "tr-08770",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R025": {
+      "id": "tr-12194",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": "R007"
+    },
+    "R026": {
+      "id": "tr-02041",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R027": {
+      "id": "tr-06290",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R028": {
+      "id": "tr-08523",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R029": {
+      "id": "tr-13085",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R030": {
+      "id": "tr-05828",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R031": {
+      "id": "tr-08213",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R032": {
+      "id": "tr-08102",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R033": {
+      "id": "tr-08077",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R034": {
+      "id": "tr-06902",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R035": {
+      "id": "tr-00567",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R036": {
+      "id": "tr-12156",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R037": {
+      "id": "tr-03485",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R038": {
+      "id": "tr-11272",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R039": {
+      "id": "tr-05850",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R040": {
+      "id": "tr-11671",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": "R044"
+    },
+    "R041": {
+      "id": "tr-12312",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R042": {
+      "id": "tr-03445",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R043": {
+      "id": "tr-04611",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": "R191"
+    },
+    "R044": {
+      "id": "tr-11671",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R045": {
+      "id": "tr-01927",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R046": {
+      "id": "tr-10386",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R047": {
+      "id": "tr-04410",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R048": {
+      "id": "tr-06701",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R049": {
+      "id": "tr-06965",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R050": {
+      "id": "tr-03989",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R051": {
+      "id": "tr-04432",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R052": {
+      "id": "tr-03912",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R053": {
+      "id": "tr-07174",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R054": {
+      "id": "tr-09323",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R055": {
+      "id": "tr-06539",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R056": {
+      "id": "tr-09224",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R057": {
+      "id": "tr-05100",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R058": {
+      "id": "tr-07130",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": "R092"
+    },
+    "R059": {
+      "id": "tr-06963",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R060": {
+      "id": "tr-07875",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": "R123"
+    },
+    "R061": {
+      "id": "tr-07066",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R062": {
+      "id": "tr-09188",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R063": {
+      "id": "tr-09811",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R064": {
+      "id": "tr-05525",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": "R071"
+    },
+    "R065": {
+      "id": "tr-10765",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R066": {
+      "id": "tr-06559",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R067": {
+      "id": "tr-10263",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R068": {
+      "id": "tr-07341",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R069": {
+      "id": "tr-08643",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R070": {
+      "id": "tr-12028",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R071": {
+      "id": "tr-05525",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R072": {
+      "id": "tr-00291",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R073": {
+      "id": "tr-09265",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R074": {
+      "id": "tr-01968",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R075": {
+      "id": "tr-11931",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R076": {
+      "id": "tr-06902",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": "R034"
+    },
+    "R077": {
+      "id": "tr-06897",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R078": {
+      "id": "tr-12453",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": "R150"
+    },
+    "R079": {
+      "id": "tr-11801",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R080": {
+      "id": "tr-06104",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R081": {
+      "id": "tr-00974",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R082": {
+      "id": "tr-02761",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R083": {
+      "id": "tr-01176",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": "R209"
+    },
+    "R084": {
+      "id": "tr-03577",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R085": {
+      "id": "tr-09948",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R086": {
+      "id": "tr-03672",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R087": {
+      "id": "tr-11307",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R088": {
+      "id": "tr-07820",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R089": {
+      "id": "tr-07456",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R090": {
+      "id": "tr-05079",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": "R170"
+    },
+    "R091": {
+      "id": "tr-10378",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R092": {
+      "id": "tr-07130",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R093": {
+      "id": "tr-05588",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R094": {
+      "id": "tr-12721",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R095": {
+      "id": "tr-00353",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R096": {
+      "id": "tr-08659",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R097": {
+      "id": "tr-01688",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R098": {
+      "id": "tr-06406",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R099": {
+      "id": "tr-00792",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R100": {
+      "id": "tr-13187",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R101": {
+      "id": "tr-00128",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R102": {
+      "id": "tr-05333",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R103": {
+      "id": "tr-10484",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R104": {
+      "id": "tr-06518",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R105": {
+      "id": "tr-05330",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R106": {
+      "id": "tr-04262",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R107": {
+      "id": "tr-09517",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R108": {
+      "id": "tr-11995",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R109": {
+      "id": "tr-09824",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R110": {
+      "id": "tr-07929",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R111": {
+      "id": "tr-01305",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R112": {
+      "id": "tr-06936",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R113": {
+      "id": "tr-03441",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R114": {
+      "id": "tr-00052",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R115": {
+      "id": "tr-00356",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R116": {
+      "id": "tr-03208",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R117": {
+      "id": "tr-07212",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R118": {
+      "id": "tr-10214",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R119": {
+      "id": "tr-05960",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R120": {
+      "id": "tr-00881",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R121": {
+      "id": "tr-00417",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R122": {
+      "id": "tr-07335",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R123": {
+      "id": "tr-07875",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R124": {
+      "id": "tr-07854",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R125": {
+      "id": "tr-02916",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R126": {
+      "id": "tr-12110",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R127": {
+      "id": "tr-04800",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R128": {
+      "id": "tr-08820",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R129": {
+      "id": "tr-11184",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R130": {
+      "id": "tr-06370",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R131": {
+      "id": "tr-03999",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R132": {
+      "id": "tr-09499",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R133": {
+      "id": "tr-05250",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R134": {
+      "id": "tr-07335",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": "R122"
+    },
+    "R135": {
+      "id": "tr-02379",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R136": {
+      "id": "tr-02499",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R137": {
+      "id": "tr-12104",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R138": {
+      "id": "tr-03141",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R139": {
+      "id": "tr-02358",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R140": {
+      "id": "tr-10885",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R141": {
+      "id": "tr-10621",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R142": {
+      "id": "tr-02041",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": "R026"
+    },
+    "R143": {
+      "id": "tr-05824",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R144": {
+      "id": "tr-09054",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R145": {
+      "id": "tr-07704",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R146": {
+      "id": "tr-13417",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R147": {
+      "id": "tr-05406",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R148": {
+      "id": "tr-06609",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R149": {
+      "id": "tr-04777",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R150": {
+      "id": "tr-12453",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R151": {
+      "id": "tr-06453",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R152": {
+      "id": "tr-10922",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R153": {
+      "id": "tr-09265",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": "R073"
+    },
+    "R154": {
+      "id": "tr-08616",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R155": {
+      "id": "tr-04005",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R156": {
+      "id": "tr-08839",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R157": {
+      "id": "tr-10694",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R158": {
+      "id": "tr-02283",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R159": {
+      "id": "tr-11468",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R160": {
+      "id": "tr-10463",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R161": {
+      "id": "tr-10768",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R162": {
+      "id": "tr-00289",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R163": {
+      "id": "tr-01492",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R164": {
+      "id": "tr-04005",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": "R155"
+    },
+    "R165": {
+      "id": "tr-07891",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R166": {
+      "id": "tr-05673",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R167": {
+      "id": "tr-10837",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R168": {
+      "id": "tr-03048",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R169": {
+      "id": "tr-06979",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R170": {
+      "id": "tr-05079",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R171": {
+      "id": "tr-04620",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R172": {
+      "id": "tr-11297",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R173": {
+      "id": "tr-11025",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R174": {
+      "id": "tr-03992",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R175": {
+      "id": "tr-04994",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R176": {
+      "id": "tr-08213",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": "R031"
+    },
+    "R177": {
+      "id": "tr-08711",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R178": {
+      "id": "tr-09333",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R179": {
+      "id": "tr-03441",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": "R113"
+    },
+    "R180": {
+      "id": "tr-10933",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R181": {
+      "id": "tr-07329",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R182": {
+      "id": "tr-12908",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R183": {
+      "id": "tr-10418",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R184": {
+      "id": "tr-00866",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R185": {
+      "id": "tr-12555",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R186": {
+      "id": "tr-00052",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": "R114"
+    },
+    "R187": {
+      "id": "tr-04788",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R188": {
+      "id": "tr-09354",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R189": {
+      "id": "tr-02515",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R190": {
+      "id": "tr-07109",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R191": {
+      "id": "tr-04611",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R192": {
+      "id": "tr-11151",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R193": {
+      "id": "tr-12600",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R194": {
+      "id": "tr-09930",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R195": {
+      "id": "tr-01419",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R196": {
+      "id": "tr-03737",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R197": {
+      "id": "tr-01763",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R198": {
+      "id": "tr-08640",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R199": {
+      "id": "tr-08401",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": "R218"
+    },
+    "R200": {
+      "id": "tr-03365",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R201": {
+      "id": "tr-08795",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R202": {
+      "id": "tr-08612",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R203": {
+      "id": "tr-08105",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R204": {
+      "id": "tr-09744",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R205": {
+      "id": "tr-00966",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R206": {
+      "id": "tr-06963",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": "R059"
+    },
+    "R207": {
+      "id": "tr-05951",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R208": {
+      "id": "tr-12436",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R209": {
+      "id": "tr-01176",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R210": {
+      "id": "tr-08894",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R211": {
+      "id": "tr-12266",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R212": {
+      "id": "tr-09575",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R213": {
+      "id": "tr-01135",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R214": {
+      "id": "tr-04095",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R215": {
+      "id": "tr-05666",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R216": {
+      "id": "tr-03784",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R217": {
+      "id": "tr-03353",
+      "A": "lora_best",
+      "B": "baseline",
+      "repeat_of": null
+    },
+    "R218": {
+      "id": "tr-08401",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R219": {
+      "id": "tr-12048",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    },
+    "R220": {
+      "id": "tr-10937",
+      "A": "baseline",
+      "B": "lora_best",
+      "repeat_of": null
+    }
+  }
+}
