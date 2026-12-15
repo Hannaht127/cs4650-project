@@ -9,7 +9,7 @@ Inputs (all optional):
   outputs/predictions/{system}_{split}.jsonl         predictions (Person 2)
   outputs/results/train_logs/*.json                  trainer log_history (Person 3)
   outputs/results/sweep_summary.csv, best_run.txt    sweep (Person 3)
-  outputs/results/human_eval/{summary.json,per_item.csv}   (Person 4)
+  outputs/results/human_eval/{summary.json,per_item.csv}   (Person 4): chart + tables
 
 Score and human-eval field names are matched case-insensitively against several
 likely spellings (see METRIC_ALIASES), so small naming differences are tolerated.
@@ -59,7 +59,8 @@ def md_table(headers, rows) -> str:
 
 
 _LATEX_ESC = {"\\": r"\textbackslash{}", "&": r"\&", "%": r"\%", "$": r"\$", "#": r"\#",
-              "_": r"\_", "{": r"\{", "}": r"\}", "~": r"\textasciitilde{}", "^": r"\textasciicircum{}"}
+              "_": r"\_", "{": r"\{", "}": r"\}", "~": r"\textasciitilde{}", "^": r"\textasciicircum{}",
+              "±": r"$\pm$", "Δ": r"$\Delta$"}
 
 
 def latex_escape(s) -> str:
@@ -293,6 +294,72 @@ def human_eval_chart() -> None:
     save_fig(fig, "human_eval")
 
 
+def _fmt_p(p):
+    if p is None:
+        return " n/a"
+    return "<0.001" if p < 0.001 else f"={p:.3f}"
+
+
+def human_eval_rows(summary: dict) -> list:
+    """Rows of the human-evaluation table from Person 4's summary.json (overall, then by type)."""
+    base, ft = summary["systems"]["baseline"], summary["systems"]["finetuned"]
+    scopes = [("All", summary["overall"])] + [(t, b) for t, b in summary.get("by_type", {}).items()]
+    rows = []
+    for scope, blk in scopes:
+        n = blk.get("n_items", "")
+        for m in ("adequacy", "fluency"):
+            a, b = blk["ratings"][base][m], blk["ratings"][ft][m]
+            rows.append([f"{scope} (n={n})", f"{m.capitalize()} (1-5)",
+                         f"{a['mean']:.2f} ± {a['sd']:.2f}", f"{b['mean']:.2f} ± {b['sd']:.2f}",
+                         f"{b['mean'] - a['mean']:+.2f}", f"Wilcoxon p{_fmt_p(blk['wilcoxon'][m]['p_value'])}"])
+        lit = blk["literal"]
+        rows.append([f"{scope} (n={n})", "Too literal",
+                     f"{100 * lit['rate'][base]:.1f}%", f"{100 * lit['rate'][ft]:.1f}%",
+                     f"{100 * (lit['rate'][ft] - lit['rate'][base]):+.1f} pp",
+                     f"McNemar p{_fmt_p(lit['mcnemar']['p_value'])}"])
+        pref = blk["preference"]
+        rows.append([f"{scope} (n={n})", "Preferred (wins)",
+                     str(pref["wins"][base]), str(pref["wins"][ft]), f"ties {pref['ties']}",
+                     f"sign test p{_fmt_p(pref['sign_test_p'])}"])
+    return rows
+
+
+def human_eval_tables() -> None:
+    path = config.RESULTS_DIR / "human_eval" / "summary.json"
+    if not path.exists():
+        warn("missing outputs/results/human_eval/summary.json; human-eval tables skipped")
+        return
+    summary = json.loads(path.read_text(encoding="utf-8"))
+    try:
+        rows = human_eval_rows(summary)
+    except (KeyError, TypeError) as e:
+        warn(f"unexpected human-eval summary format ({e}); human-eval tables skipped")
+        return
+    base, ft = summary["systems"]["baseline"], summary["systems"]["finetuned"]
+    save_table("human_eval", ["Subset", "Measure", base, ft, "Diff", "Test"], rows,
+               "Human evaluation on the test set (one rater, blind A/B).", col_spec="llllll")
+
+    errs = summary.get("error_types")
+    if errs:
+        cats = list(errs[base])
+        save_table("human_eval_errors", ["Error type", base, ft],
+                   [[c.replace("_", " "), str(errs[base][c]), str(errs[ft].get(c, 0))] for c in cats],
+                   "Error types per system (human evaluation, test set).", col_spec="lrr")
+
+    cons = summary.get("consistency")
+    if cons:
+        crow = []
+        for m in ("adequacy", "fluency", "literal", "error_type", "preference"):
+            if m in cons:
+                c = cons[m]
+                kappa = c.get("quadratic_weighted_kappa")
+                crow.append([m.replace("_", " "), str(c["n"]), f"{100 * c['percent_agreement']:.0f}%",
+                             "-" if kappa is None else f"{kappa:.2f}"])
+        save_table("human_eval_consistency", ["Measure", "n", "Agreement", "Quadratic weighted kappa"], crow,
+                   f"Rater self-consistency on {cons.get('n_repeated_items', '?')} repeated items.",
+                   col_spec="lrrr")
+
+
 def dataset_stats_table() -> None:
     sets = [("clean (all)", config.CLEAN_PATH), ("train", config.TRAIN_PATH), ("val", config.VAL_PATH),
             ("test", config.TEST_PATH if config.TEST_PATH.exists() else config.TEST_UNVERIFIED_PATH)]
@@ -356,6 +423,7 @@ def main(argv=None) -> int:
     sweep_chart()
     ablation_chart(args.split, base)
     human_eval_chart()
+    human_eval_tables()
     dataset_stats_table()
     return 0
 

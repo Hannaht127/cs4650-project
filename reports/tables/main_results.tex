@@ -1,0 +1,15 @@
+\begin{table}[t]
+\centering
+\begin{tabular}{lrrrr}
+\hline
+Metric & baseline & lora\_best & Diff & 95\% CI \\
+\hline
+BERTScore P & 0.347 & 0.471 & +0.125 & [+0.093, +0.155] \\
+BERTScore R & 0.345 & 0.461 & +0.116 & [+0.087, +0.145] \\
+BERTScore F1 & 0.346 & 0.466 & +0.120 & [+0.092, +0.148] \\
+chrF & 21.340 & 28.131 & +6.791 & [+4.216, +9.434] \\
+\hline
+\end{tabular}
+\caption{Automatic metrics on the test set (n=200); CI from a paired bootstrap (1000 resamples, seed 42).}
+\label{tab:main_results}
+\end{table}
