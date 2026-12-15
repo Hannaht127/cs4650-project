@@ -63,3 +63,34 @@ def test_main_runs_end_to_end_and_skips_missing(tmp_path, monkeypatch, capsys):
     assert qual_md.count("| improved |") == 10 and qual_md.count("| worsened |") == 5
     assert (tmp_path / "figs" / "scores_by_type.png").exists()
     assert (tmp_path / "tables" / "main_results.tex").exists()
+
+
+def test_latex_escape_handles_plus_minus_and_delta():
+    from src.report.make_figures import latex_escape
+    assert latex_escape("1.2 ± 0.3") == r"1.2 $\pm$ 0.3"
+    assert latex_escape("ΔF1 50%") == r"$\Delta$F1 50\%"
+
+
+def test_human_eval_rows_from_summary():
+    from src.report.make_figures import human_eval_rows
+
+    def block(n, a_base, a_ft, p):
+        r = lambda m: {"n": n, "mean": m, "sd": 1.0}
+        return {
+            "n_items": n,
+            "ratings": {"baseline": {"adequacy": r(a_base), "fluency": r(4.0)},
+                        "lora_best": {"adequacy": r(a_ft), "fluency": r(4.5)}},
+            "wilcoxon": {"adequacy": {"p_value": p}, "fluency": {"p_value": 0.2}},
+            "literal": {"rate": {"baseline": 0.2, "lora_best": 0.1}, "mcnemar": {"p_value": 0.05}},
+            "preference": {"wins": {"baseline": 3, "lora_best": 7}, "ties": 1, "sign_test_p": 0.0001},
+        }
+
+    summary = {"systems": {"baseline": "baseline", "finetuned": "lora_best"},
+               "overall": block(10, 2.0, 3.0, 0.0001), "by_type": {"idiom": block(8, 2.0, 2.5, 0.01)}}
+    rows = human_eval_rows(summary)
+    assert len(rows) == 8  # 4 measures x (overall + 1 type)
+    assert rows[0] == ["All (n=10)", "Adequacy (1-5)", "2.00 ± 1.00", "3.00 ± 1.00", "+1.00", "Wilcoxon p<0.001"]
+    assert rows[1][-1] == "Wilcoxon p=0.200"
+    assert rows[2][2:5] == ["20.0%", "10.0%", "-10.0 pp"]
+    assert rows[3][2:] == ["3", "7", "ties 1", "sign test p<0.001"]
+    assert rows[4][0] == "idiom (n=8)"
